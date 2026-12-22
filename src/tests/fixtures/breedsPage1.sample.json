@@ -1,0 +1,444 @@
+{
+ "data": [
+  {
+   "id": "036feed0-da8a-42c9-ab9a-57449b530b13",
+   "type": "breed",
+   "attributes": {
+    "name": "Affenpinscher",
+    "description": "The Affenpinscher is a small and playful breed of dog that was originally bred in Germany for hunting small game. They are intelligent, energetic, and affectionate, and make excellent companion dogs.",
+    "life": {
+     "max": 16,
+     "min": 14
+    },
+    "male_weight": {
+     "max": 6,
+     "min": 4
+    },
+    "female_weight": {
+     "max": 6,
+     "min": 4
+    },
+    "hypoallergenic": true,
+    "male_height": {
+     "max": 29,
+     "min": 23
+    },
+    "female_height": {
+     "max": 29,
+     "min": 23
+    },
+    "origin": {
+     "era": "17th century",
+     "region": "Central Europe",
+     "country": "Germany"
+    },
+    "coat": {
+     "type": "wire",
+     "colors": [
+      "black",
+      "gray",
+      "silver",
+      "red",
+      "black and tan"
+     ],
+     "length": "short"
+    },
+    "traits": {
+     "energy": 3,
+     "barking": 3,
+     "drooling": 1,
+     "grooming": 3,
+     "shedding": 2,
+     "temperament": [
+      "confident",
+      "curious",
+      "stubborn",
+      "playful",
+      "alert",
+      "mischievous"
+     ],
+     "trainability": 3,
+     "good_with_dogs": 3,
+     "exercise_minutes": 30,
+     "apartment_friendly": 5,
+     "good_with_children": 3,
+     "good_with_strangers": 2
+    },
+    "other_names": [
+     "Monkey Terrier",
+     "Affen",
+     "Diablotin Moustachu"
+    ],
+    "recognized_by": [
+     "AKC",
+     "FCI",
+     "UKC",
+     "KC",
+     "CKC",
+     "ANKC",
+     "NZKC"
+    ],
+    "sources": [
+     {
+      "url": "https://images.akc.org/pdf/breeds/standards/Affenpinscher.pdf",
+      "title": "Official Standard of the Affenpinscher (AKC)"
+     },
+     {
+      "url": "https://www.ukcdogs.com/docs/breeds/affenpinscher-breed-standard.pdf",
+      "title": "AFFENPINSCHER Official UKC Breed Standard"
+     },
+     {
+      "url": "https://brit-petfood.com/en/breed-catalog/pinscher-and-schanuzer-molossoid-breeds-swiss-mountain-and-cattle-dogs/affenpinscher",
+      "title": "Affenpinscher \u2013 FCI Group II breed catalog"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Affenpinscher",
+      "title": "Affenpinscher - Wikipedia"
+     },
+     {
+      "url": "https://www.akc.org/expert-advice/dog-breeds/affenpinscher-history/",
+      "title": "Affenpinscher History: Where the Breed Originated"
+     }
+    ],
+    "images": [
+     {
+      "id": "1861dc37-a00b-4e34-b9b8-8c03b6e58b61",
+      "url": "https://images.dogapi.dog/01v98q4ttqulz609aw8r5h8i1g44",
+      "thumb": "https://images.dogapi.dog/zpwegcab6hzq09q0eyl8oxf66lve",
+      "medium": "https://images.dogapi.dog/f57sae5b2xqi6pxdq6r8tw1h4c8t",
+      "large": "https://images.dogapi.dog/21mg55zlym6nq3o6cm56v0itkdad",
+      "attribution": {
+       "author": "Futurebreak",
+       "license": "CC0",
+       "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+       "source": "wikimedia_commons",
+       "source_url": "https://commons.wikimedia.org/wiki/File:Affenpinscher_breed.jpg"
+      }
+     },
+     {
+      "id": "add89f7d-2d3c-4e45-9752-8691c2ed5324",
+      "url": "https://images.dogapi.dog/6yxkty9uxjqu88oaatkeh61gudor",
+      "thumb": "https://images.dogapi.dog/lb77ge24lydsghqozajjik9fyw8u",
+      "medium": "https://images.dogapi.dog/t78mfk32frxrfsr9hipqqtfnj4zc",
+      "large": "https://images.dogapi.dog/wtkz5owjefxeuylfeag1gmf43pqb",
+      "attribution": {
+       "author": "Kristy May for Pets Advisor www.petful.com - Uploaded at Petful",
+       "license": "CC BY 2.0",
+       "license_url": "https://creativecommons.org/licenses/by/2.0",
+       "source": "wikimedia_commons",
+       "source_url": "https://commons.wikimedia.org/wiki/File:2013_Westminster_Kennel_Club_Dog_Show-_Affenpinscher_Joey_aka_GCH_Banana_Joe_V_Tani_Kazari_(8471258772).jpg"
+      }
+     }
+    ]
+   },
+   "relationships": {
+    "group": {
+     "data": {
+      "id": "f56dc4b1-ba1a-4454-8ce2-bd5d41404a0c",
+      "type": "group"
+     }
+    }
+   }
+  },
+  {
+   "id": "dd9362cc-52e0-462d-b856-fccdcf24b140",
+   "type": "breed",
+   "attributes": {
+    "name": "Afghan Hound",
+    "description": "The Afghan Hound is a large and elegant breed of dog that was originally bred in Afghanistan for hunting small game. They are intelligent, independent, and athletic, and make excellent companion dogs.",
+    "life": {
+     "max": 14,
+     "min": 12
+    },
+    "male_weight": {
+     "max": 27,
+     "min": 23
+    },
+    "female_weight": {
+     "max": 25,
+     "min": 20
+    },
+    "hypoallergenic": false,
+    "male_height": {
+     "max": 71,
+     "min": 66
+    },
+    "female_height": {
+     "max": 66,
+     "min": 61
+    },
+    "origin": {
+     "era": "ancient, thousands of years old",
+     "country": "Afghanistan"
+    },
+    "coat": {
+     "type": "long",
+     "colors": [
+      "fawn",
+      "gold",
+      "cream",
+      "red",
+      "black",
+      "brindle",
+      "blue",
+      "gray",
+      "white",
+      "tricolour"
+     ],
+     "length": "long"
+    },
+    "traits": {
+     "energy": 4,
+     "barking": 2,
+     "drooling": 1,
+     "grooming": 5,
+     "shedding": 2,
+     "temperament": [
+      "dignified",
+      "aloof",
+      "independent",
+      "aristocratic",
+      "gentle",
+      "clownish"
+     ],
+     "trainability": 2,
+     "good_with_dogs": 3,
+     "exercise_minutes": 45,
+     "apartment_friendly": 2,
+     "good_with_children": 3,
+     "good_with_strangers": 2
+    },
+    "other_names": [
+     "Tazi",
+     "Balkh Hound",
+     "Baluchi Hound",
+     "Barakzai Hound"
+    ],
+    "recognized_by": [
+     "AKC",
+     "FCI",
+     "UKC",
+     "KC",
+     "CKC",
+     "ANKC",
+     "NZKC"
+    ],
+    "sources": [
+     {
+      "url": "https://images.akc.org/pdf/breeds/standards/AfghanHound.pdf",
+      "title": "Official Standard of the Afghan Hound - AKC"
+     },
+     {
+      "url": "https://afghanhoundclubofamerica.org/index.php/information/breed-standard",
+      "title": "Afghan Hound Club of America - Breed Standard"
+     },
+     {
+      "url": "https://www.ukcdogs.com/afghan-hound",
+      "title": "Breed Standards: Afghan Hound - United Kennel Club (UKC)"
+     },
+     {
+      "url": "https://en.wikipedia.org/wiki/Afghan_Hound",
+      "title": "Afghan Hound - Wikipedia"
+     },
+     {
+      "url": "https://www.hillspet.com/dog-care/dog-breeds/afghan-hound",
+      "title": "Afghan Hound Dog Breed - Hill's Pet"
+     },
+     {
+      "url": "https://showsightmagazine.com/dog-breeds/afghan-hound/",
+      "title": "Afghan Hound Dog Breed and Characteristics - ShowSight Magazine"
+     }
+    ],
+    "images": [
+     {
+      "id": "798056d5-89e1-45c2-ad63-55d7e57f758d",
+      "url": "https://images.dogapi.dog/5xtxxxvsi6aib3e9diglsqkkiztp",
+      "thumb": "https://images.dogapi.dog/y6y2na0wk7pymv0sc4qy5pxcnopz",
+      "medium": "https://images.dogapi.dog/f0t6j6yhrj9asbbi6c1mddv6klqm",
+      "large": "https://images.dogapi.dog/issmoegbcrewau20uk35f3ivs0nw",
+      "attribution": {
+       "author": "SheltieBoy",
+       "license": "CC BY 2.0",
+       "license_url": "https://creativecommons.org/licenses/by/2.0",
+       "source": "wikimedia_commons",
+       "source_url": "https://commons.wikimedia.org/wiki/File:AKC_Helena_Fall_Dog_Show_2011.jpg"
+      }
+     },
+     {
+      "id": "3d076b5f-8c8a-44df-ba3d-192fee368aff",
+      "url": "https://images.dogapi.dog/6dnfj0bpp9a9qtg1qdgytwmrpk9s",
+      "thumb": "https://images.dogapi.dog/x8186a9e9uuprqjfvrcjmrhrb1di",
+      "medium": "https://images.dogapi.dog/eyni9w2udihw38jlcl4az0yuq8xd",
+      "large": "https://images.dogapi.dog/ecwxjjwoh960d3ik566mlti0oyf4",
+      "attribution": {
+       "author": "Jessie Pearl",
+       "license": "CC BY 2.0",
+       "license_url": "https://creativecommons.org/licenses/by/2.0",
+       "source": "wikimedia_commons",
+       "source_url": "https://commons.wikimedia.org/wiki/File:Afghan_Hound3.jpg"
+      }
+     }
+    ]
+   },
+   "relationships": {
+    "group": {
+     "data": {
+      "id": "be0147df-7755-4228-b132-2518c0c6d10d",
+      "type": "group"
+     }
+    }
+   }
+  },
+  {
+   "id": "1460844f-841c-4de8-b788-271aa4d63224",
+   "type": "breed",
+   "attributes": {
+    "name": "Airedale Terrier",
+    "description": "The Airedale Terrier is a large and powerful breed of dog that was originally bred in England for hunting small game. They are intelligent, energetic, and determined, and make excellent hunting dogs.",
+    "life": {
+     "max": 14,
+     "min": 12
+    },
+    "male_weight": {
+     "max": 23,
+     "min": 20
+    },
+    "female_weight": {
+     "max": 20,
+     "min": 18
+    },
+    "hypoallergenic": false,
+    "male_height": {
+     "max": 61,
+     "min": 56
+    },
+    "female_height": {
+     "max": 58,
+     "min": 56
+    },
+    "origin": {
+     "era": "19th century (1850s-1880s)",
+     "region": "Aire Valley, Yorkshire",
+     "country": "England"
+    },
+    "coat": {
+     "type": "wire",
+     "colors": [
+      "black and tan",
+      "dark grizzle and tan"
+     ],
+     "length": "medium"
+    },
+    "traits": {
+     "energy": 4,
+     "barking": 3,
+     "drooling": 1,
+     "grooming": 4,
+     "shedding": 1,
+     "temperament": [
+      "intelligent",
+      "courageous",
+      "confident",
+      "friendly",
+      "alert",
+      "independent"
+     ],
+     "trainability": 4,
+     "good_with_dogs": 3,
+     "exercise_minutes": 60,
+     "apartment_friendly": 2,
+     "good_with_children": 4,
+     "good_with_strangers": 3
+    },
+    "other_names": [
+     "King of Terriers",
+     "Waterside Terrier",
+     "Bingley Terrier"
+    ],
+    "recognized_by": [
+     "AKC",
+     "FCI",
+     "UKC",
+     "KC",
+     "CKC",
+     "ANKC",
+     "NZKC"
+    ],
+    "sources": [
+     {
+      "url": "https://airedale.org/your-airedale/breed-standard/",
+      "title": "Breed Standard - Airedale Terrier Club of America"
+     },
+     {
+      "url": "https://www.hillspet.com/dog-care/dog-breeds/airedale-terrier",
+      "title": "Airedale Terrier Dog Breed - Temperament, Personality and Characteristics"
+     },
+     {
+      "url": "https://www.dogbreedinfo.com/airedale.htm",
+      "title": "Airedale Terrier Dog Breed Information and Pictures"
+     },
+     {
+      "url": "https://www.petmd.com/dog/breeds/airedale-terrier",
+      "title": "Airedale Terrier Dog Breed Health and Care"
+     },
+     {
+      "url": "https://www.furrycritter.com/pages/descriptions/dogs/a/airedale_terrier.htm",
+      "title": "Airedale Terrier - Complete Breed Guide"
+     }
+    ],
+    "images": [
+     {
+      "id": "0054cbd2-e395-4649-aafe-b7abc0d70afd",
+      "url": "https://images.dogapi.dog/7117unziai07pg0nhg70iqldsi0n",
+      "thumb": "https://images.dogapi.dog/9f78m7tbb8rtpkuq506ymlev1528",
+      "medium": "https://images.dogapi.dog/25qnum9zvfekevhxiewtqih91mxd",
+      "large": "https://images.dogapi.dog/bcxbm3snnpr7p7cxexx47lqi56m7",
+      "attribution": {
+       "author": "Zuni1520",
+       "license": "CC BY-SA 3.0",
+       "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+       "source": "wikimedia_commons",
+       "source_url": "https://commons.wikimedia.org/wiki/File:Airedale-terrier-charles14m.jpg"
+      }
+     },
+     {
+      "id": "16cfdf69-c5ae-4c13-9e7c-3a79b962f73c",
+      "url": "https://images.dogapi.dog/db0jgs1srohox1trd2sodpplel77",
+      "thumb": "https://images.dogapi.dog/7eljtchctq5bmiyp4gdqbpmbl6zb",
+      "medium": "https://images.dogapi.dog/ebln3wjric0wfuv5gj5sskdhdmjp",
+      "large": "https://images.dogapi.dog/zhknboygu3t5emprccgnu0wks7gu",
+      "attribution": {
+       "author": "Angela Montillon",
+       "license": "CC BY-SA 2.0",
+       "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+       "source": "wikimedia_commons",
+       "source_url": "https://commons.wikimedia.org/wiki/File:AiredaleDog.jpg"
+      }
+     }
+    ]
+   },
+   "relationships": {
+    "group": {
+     "data": {
+      "id": "1bbf373b-1937-4e73-9863-45385daa4979",
+      "type": "group"
+     }
+    }
+   }
+  }
+ ],
+ "meta": {
+  "pagination": {
+   "current": 1,
+   "next": 2,
+   "last": 6,
+   "records": 283
+  }
+ },
+ "links": {
+  "self": "https://dogapi.dog/api/v2/breeds?page[number]=1&page[size]=48",
+  "current": "https://dogapi.dog/api/v2/breeds?page[number]=1&page[size]=48",
+  "next": "https://dogapi.dog/api/v2/breeds?page[number]=2&page[size]=48",
+  "last": "https://dogapi.dog/api/v2/breeds?page[number]=6&page[size]=48"
+ }
+}
