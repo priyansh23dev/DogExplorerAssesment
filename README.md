@@ -174,15 +174,16 @@ Values are read at build time; restart Metro with `--reset-cache` after changing
 
 ```mermaid
 flowchart LR
-  API[(Dog API)] -->|pages of 48, retry + backoff| Client[api/ client, parsers, pagination]
-  Client -->|typed, validated Breed records| Sync[database/sync.ts]
-  Sync -->|one transaction| DB[(SQLite)]
-  DB -->|283 summaries| Store[Redux store]
-  Store -->|memoised selectors| Explorer[Explorer screen]
-  DB -->|one full record| Detail[Breed detail screen]
-  Net[Connectivity + app state] -->|trigger| Sync
-  Explorer & Detail -->|ask for a URL| Images[Image cache on disk]
-  Images -.->|index| DB
+  API["Dog API"] -->|Fetch pages| Client["API client"]
+  Client -->|Validate records| Sync["Database sync"]
+  Sync -->|Save transaction| DB["SQLite"]
+  DB -->|Breed summaries| Store["Redux store"]
+  Store -->|Memoised selectors| Explorer["Explorer screen"]
+  DB -->|Full breed record| Detail["Breed detail screen"]
+  Network["Connectivity and app state"] -->|Trigger sync| Sync
+  Explorer -->|Request image| Images["Disk image cache"]
+  Detail -->|Request image| Images
+  Images -.->|Cache index| DB
 ```
 
 The one rule the whole app follows: **the UI only shows what was read from SQLite.** The network
