@@ -29,7 +29,6 @@ SQLite (`op-sqlite`) and React Navigation.
 - [Testing](#testing)
 - [Performance](#performance)
 - [Troubleshooting](#troubleshooting)
-- [Known limits](#known-limits)
 - [Data and photo credits](#data-and-photo-credits)
 
 ## Features
@@ -338,14 +337,6 @@ No measurement was taken on a physical device.
 | iOS build fails after pulling changes | Run `cd ios && pod install`. |
 | Need to test offline on Android | Use the release build; a debug build cannot load its code with the network off. |
 | Start with an empty database | Uninstall the app, or clear its storage in the system settings. |
-
-## Known limits
-
-- Images a user has not yet seen are not available offline; a placeholder with a retry is shown.
-  Downloading all 2,354 photos up front was ruled out on purpose (see DECISIONS).
-- Search and filters run in memory over the 283 summaries. That is the right size for this
-  data set; a much larger one would move them into SQL.
-- No end-to-end or component tests yet.
 
 ## Data and photo credits
 
